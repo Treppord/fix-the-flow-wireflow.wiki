@@ -1,6 +1,6 @@
-# User Story
+## User Story
 
-## Toevoegen van Vrienden en Familie voor Samenwerking op Funda Huislijsten**
+### Toevoegen van Vrienden en Familie voor Samenwerking op Funda Huislijsten**
 
 **Als** een geregistreerde gebruiker van de Funda-website,
 **wil ik** vrienden en familie kunnen toevoegen aan mijn account,
@@ -29,3 +29,10 @@
 
 **Achtergrond:**
 Deze functie maakt het voor gebruikers gemakkelijker om hun zoektocht naar een woning te delen en te verbeteren 
+
+
+
+## Schetsen
+
+![Wireflow Schets](https://i.imgur.com/8SjZDDU.jpg)
+![Breakdown Schets](https://i.imgur.com/2lNeBnC.jpg)
